@@ -17,9 +17,9 @@ export default function SignInPage() {
         <PublicBrowseNav />
         <section className={styles.card}>
         <p className={styles.eyebrow}>Author access</p>
-        <h1 className={styles.title}>Sign in</h1>
+        <h1 className={styles.title}>Sign in or create an account</h1>
         <p className={styles.lede}>
-          Sign in to edit your guides. Public guides stay open to everyone.
+          Create guides, follow authors and save guides. Public guides stay open to everyone.
         </p>
         <Suspense fallback={null}>
           <SignInForm />
