@@ -13,7 +13,13 @@ A single author who knows a place well and wants to share it - no accounts beyon
 4. Public guide - the shareable read-only view at a slug URL
 5. Place detail - a place's photos, notes, category, and rating
 
-## Out of scope (v1)
-- Following, feeds, comments, saves
-- Multi-author guides
-- Real-time collaboration
+## Social and collaboration (added after v1)
+- Following authors; a feed of new public guides from followed authors
+- Saving guides to a personal list
+- Comments on public guides
+- Multi-author guides: the owner adds co-authors by handle; co-authors edit places and photos
+- Real-time collaboration: co-author edits appear live in the editor, with presence
+
+## Out of scope
+- Notifications, direct messages, reactions
+- Roles beyond owner and co-author
