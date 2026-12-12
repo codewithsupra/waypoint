@@ -1,7 +1,7 @@
 # Waypoint - Product Requirements
 
 ## What it is
-A tool for created curated, photo-forward map guides. A guide is a styled map plus a set of place cards. Guides are private by default and shareable by public link.
+A tool for creating curated, photo-forward map guides. A guide is a styled map plus a set of place cards. Guides are private by default and shareable by public link.
 
 ## Who it's for
 A single author who knows a place well and wants to share it - no accounts beyond the author, no social features.
